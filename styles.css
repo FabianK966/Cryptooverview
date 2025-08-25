@@ -1,0 +1,21 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f3f3f3;
+  margin: 20px;
+}
+
+h1 {
+  text-align: center;
+}
+
+.iframes {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+iframe {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
